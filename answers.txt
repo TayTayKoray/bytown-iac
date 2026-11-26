@@ -1,0 +1,8 @@
+Q1: Terraform notes when the server was deleted andit remembers the last state it was in so 
+through code you could roll back to when that container was existent
+Q2: becasuse its the current state of all the containers is update with the containers meaning 
+its always updating as well as having important information to the contaienrs themselves
+Q3: Terraform montiors and saves the states of all containers while ansible is used to 
+configure the specefic preferences on features on the containers
+Q4: CLoud provider secures information traveling bettween and on the cloud through encryption 
+while on the cloud VM you secure the system itself through firewalls and file encryption
