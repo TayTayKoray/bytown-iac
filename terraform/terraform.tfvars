@@ -1,2 +1,2 @@
 seed      = 14
-instances = 2
+instances = 3
